@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lorenzocilia40.github.io/Lorenzo-Cilia-Portfolio/sitemap.xml

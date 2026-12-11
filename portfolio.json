@@ -1,0 +1,3577 @@
+{
+  "url": "https://lorenzocilia40.github.io/Lorenzo-Cilia-Portfolio/",
+  "contact": {
+    "email": "lorenzocilia40@gmail.com",
+    "instagram": "https://www.instagram.com/sh0tbyzo/",
+    "linkedin": "https://www.linkedin.com/in/lorenzo-cilia-231b793a4"
+  },
+  "introduction": "Hello, I'm Lorenzo, a professional automotive photographer and designer based in Monterey, CA.",
+  "homeDesign": {
+    "project": "type-tales",
+    "asset": "design/type-tales-gradient.webp"
+  },
+  "hero": {
+    "alt": "Silver Pininfarina Battista with both doors raised beside the ocean at sunset",
+    "desktopAVIF": [
+      {
+        "asset": "coast-hero-768.avif",
+        "width": 768,
+        "height": 512
+      },
+      {
+        "asset": "coast-hero-1280.avif",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "asset": "coast-hero-1920.avif",
+        "width": 1920,
+        "height": 1280
+      }
+    ],
+    "mobileAVIF": [
+      {
+        "asset": "coast-hero-mobile-480.avif",
+        "width": 480,
+        "height": 600
+      },
+      {
+        "asset": "coast-hero-mobile-900.avif",
+        "width": 900,
+        "height": 1125
+      }
+    ],
+    "mobileWebP": {
+      "asset": "coast-hero-mobile.webp",
+      "width": 720,
+      "height": 900
+    },
+    "webp": {
+      "asset": "coast-hero.webp",
+      "width": 1600,
+      "height": 1067
+    },
+    "social": {
+      "asset": "coast-hero-share.jpg",
+      "width": 1200,
+      "height": 800
+    },
+    "credit": "Lorenzo Cilia"
+  },
+  "shoots": [
+    {
+      "slug": "frank-heyl-bugatti-veyron",
+      "title": "Frank Heyl’s Bugatti Veyron",
+      "photos": [
+        {
+          "alt": "Front three-quarter view of a green Bugatti Veyron parked beside the coast",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04410-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04410-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "The green Bugatti Veyron in side profile against the ocean, with yellow lines in the foreground",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04409-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04409-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Head-on view of the Veyron’s headlights and horseshoe grille on a coastal road",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04416-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04416-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "The Veyron parked beside a wooden rail overlooking the ocean with its rear wing raised",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04453-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04453-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Close view of the front wheel, brake caliper, and two-tone green fender",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04469-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04469-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Close view of the green driver-side door and its Art Forme Technique script",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04420-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04420-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Roof intake, polished fuel cap, and orange seat belt with ocean surf behind the car",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04425-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04425-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Green side mirror above the open door’s orange, cream, and polished metal trim",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04434-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04434-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Orange and cream cabin with a Bugatti steering wheel and polished center console",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04422-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04422-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Drawings of Bugatti designs across the orange headliner above the cream seats",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-05098-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-05098-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "View down into the Veyron’s engine bay with both doors open beside the coast",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04432-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04432-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Small side profile of the Veyron beneath a large cypress tree",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04485-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04485-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "The Veyron framed by cypress branches and a curving road",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04482-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04482-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view of the parked Veyron with its wing raised",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04497-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04497-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "The green Veyron drives through a bend with blurred cypress trees and roadside fencing",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04657-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04657-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Head-on rolling photograph of the green Veyron between white and yellow road markings",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-05061-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-05061-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear view of the Veyron in motion on a winding coastal road",
+          "gridWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04847-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "frank-heyl-bugatti-veyron/veyron-04847-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "koenigsegg-ccgt",
+      "title": "Koenigsegg CCGT1",
+      "photos": [
+        {
+          "alt": "Front three-quarter view of the white Koenigsegg CCGT on a winding coastal road",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07078-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07078-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Overhead view of the white Koenigsegg beside breaking surf",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07066-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07066-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "White CCGT on a road curving around a coastal cliff",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07051-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07051-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Head-on view of the CCGT between the cliff and stone seawall",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07050-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07050-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear view of the white Koenigsegg CCGT with both doors open by the ocean",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07040-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07040-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "CCGT wing endplate beside the round red taillights",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07048-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07048-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear wing endplate against the rock face",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07102-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07102-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Dark five-spoke wheel and center lock",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07099-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07099-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rounded front bodywork and headlight",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07094-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07094-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front splitter and white hood seen from the front quarter",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07095-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07095-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "CCGT lettering on the door below the side mirror",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07093-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07093-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Raised CCGT door beside the rock face",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07074-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07074-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Koenigsegg lettering across the rear wing above the engine bay",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07089-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07089-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear deck and air intake aligned with a bend in the coastal road",
+          "gridWebp": {
+            "asset": "koenigsegg-ccgt/dsc07091-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "koenigsegg-ccgt/dsc07091-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "shelby-super-snake",
+      "title": "Shelby Super Snake",
+      "photos": [
+        {
+          "alt": "Red Shelby Super Snake parked beside a stone seawall with the ocean behind it",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03938-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03938-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Elevated front three-quarter view of the red Shelby between a coastal road and blue water",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03952-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03952-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "The Shelby’s striped hood, grille and front splitter beside the seawall",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03942-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03942-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Close side view of the red Shelby with a bronze rear wheel and black wing",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03940-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03940-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Carbon-fiber louvers and white racing stripes across the Shelby’s red hood",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03948-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03948-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "The Shelby parked on a bend with the ocean and cypress trees in the background",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03961-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03961-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Low close-up of the Shelby’s front corner, headlight and grille",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03962-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03962-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Side view of the red Shelby next to a rocky bluff and shaded road",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03944-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03944-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Super Snake fender badge and bronze front wheel beside a rock face",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03975-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03975-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Centered rear view of the Shelby with white stripes and a wide black wing",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03950-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03950-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Elevated rear three-quarter view of the Shelby above a rocky inlet",
+          "gridWebp": {
+            "asset": "shelby-super-snake/super-snake-03956-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "shelby-super-snake/super-snake-03956-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "porsche-911-carrera-rs-993",
+      "title": "Porsche 993 Carrera RS",
+      "photos": [
+        {
+          "alt": "Yellow Porsche 911 Carrera RS on a coastal road, framed by flowers",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06905-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06905-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Head-on view of the yellow 911 along the coast",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06908-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06908-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Side profile of the yellow Carrera RS against the ocean",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06945-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06945-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view of the Carrera RS beside the ocean",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06921-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06921-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear wheel in bright low-angle sunlight",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06916-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06916-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Yellow rear wing in profile",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06936-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06936-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Porsche crest on the yellow hood",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06938-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06938-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Steering wheel and patterned driver's seat",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06952-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06952-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Bucket seat with yellow seat belt",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06975-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06975-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Center console and hand brake",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06963-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06963-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Carrera RS door sill beside the patterned seat",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06958-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06958-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Two-tier rear wing against the coast",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06980-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06980-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Centered rear view showing the raised wing",
+          "gridWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06924-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-carrera-rs-993/dsc06924-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mclaren-675lt",
+      "title": "McLaren 675LT Spider",
+      "photos": [
+        {
+          "alt": "Silver McLaren 675LT Spider in a gravel courtyard",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00312-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00312-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Silver McLaren with timber barns behind it",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09882-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09882-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Front of the McLaren against a wood-sided house",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00301-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00301-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Side profile of the 675LT Spider outside the barns",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09889-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09889-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Alloy wheel and brake disc seen close up",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00144-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00144-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Front three-quarter view of the McLaren in a gravel yard at sunset",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09867-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09867-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Side profile across a bed of lavender",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00443-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00443-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Close view of the McLaren's rear half in sunlight",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00253-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00253-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Headlight and nose of the 675LT Spider",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00069-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00069-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Badge on the silver hood in side light",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09980-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09980-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Centered front view in the gravel courtyard",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09880-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09880-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view in front of garage doors",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09904-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09904-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Centered rear view with both doors raised among the trees",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00320-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00320-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view with raised doors beside a timber building",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00366-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00366-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Black seats above a door sill marked McLaren",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00600-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00600-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Raised door and open cabin with a timber house in the distance",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00613-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00613-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Steering wheel and console seen through the raised door",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00615-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00615-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Instrument cluster and steering wheel",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00620-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00620-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Headrests and dark cabin with sunset reflections",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00699-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00699-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Overhead view of the black seats and center console",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00716-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00716-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Buttons and controls on the center console",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00736-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00736-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "675LT identification plaque in the cabin",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00604-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00604-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Warm sunlight reflected along the side intake",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00590-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00590-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear deck and engine cover behind the open seats",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00672-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00672-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Rear bodywork and exhaust in backlight",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00664-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00664-full.webp",
+            "width": 781,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Wide rear view of the McLaren with the doors closed",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09910-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09910-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Centered rear view with pine trees in the background",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09920-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09920-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear quarter of the open-top McLaren in warm sunlight",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00676-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00676-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Front fender and wheel seen close up",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00550-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00550-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Front wheel and flank under dappled sunlight",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00545-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00545-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Front wheel and silver bodywork reflecting the house",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00542-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00542-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Sunlit wheel and silver fender",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00168-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00168-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear wheel and side intake in the shade",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00184-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00184-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Headlight and hood in dappled light",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00094-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00094-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Reflections in the silver bodywork beside a wheel and gravel",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00025-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00025-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Side air intake with tree shadows on the bodywork",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00038-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00038-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Sculpted air intake and silver door beside the courtyard",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00048-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00048-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Close view of the hood, headlights, and front grille",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09993-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09993-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Elevated head-on view showing the open seats",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09983-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09983-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Head-on view across a garden with a greenhouse",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00297-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00297-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Wide head-on view in front of a timber house",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09869-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09869-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Front three-quarter view of the McLaren on gravel beside a timber barn",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00238-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00238-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Silver McLaren seen from ground level outside a timber house",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00226-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00226-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Side view in golden light outside the house",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00522-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00522-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view in a sunlit courtyard",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc09962-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc09962-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Silver McLaren framed by purple flowers",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00428-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00428-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Distant view of the silver McLaren beyond the garden",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00400-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00400-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Wide view of the McLaren beyond the garden path",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00290-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00290-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "McLaren at the far end of a curving garden path",
+          "gridWebp": {
+            "asset": "mclaren-675lt/dsc00266-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "mclaren-675lt/dsc00266-full.webp",
+            "width": 700,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "porsche-911-gt3-rs",
+      "title": "Porsche 911 GT3 RS",
+      "photos": [
+        {
+          "alt": "Orange Porsche 911 GT3 RS in profile beside the ocean",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-1-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-1-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view of the orange 911 overlooking the coast",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-2-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-2-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Orange hood and Porsche crest beside a stone seawall",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-3-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-3-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view with a long shadow across the coastal road",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-4-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-4-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Orange rear bumper, taillights, and wing beside the ocean",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-5-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-5-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear wing with the rocky coast visible behind it",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-6-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-6-of-16-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Black wheel and yellow brake caliper",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-7-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-7-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Vented orange front fender above the wheel",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-8-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-8-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "GT3 RS cockpit seen through the open door",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-9-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-9-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Porsche steering wheel and center console",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-10-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-10-of-16-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear wheel and wing next to the rocky shore",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-11-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-11-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front wheel and orange fender against the ocean",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-12-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-12-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Bucket seat and red harness through the open door",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-13-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-13-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Distant view of the orange 911 past coastal grasses",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-14-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-14-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Orange GT3 RS from a low angle across the grasses",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-15-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-15-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Orange Porsche on the coastal road above a flower-covered bank",
+          "gridWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-16-of-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-gt3-rs/porsche-monterey-gt3rs-16-of-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "porsche-911-speedster",
+      "title": "Porsche 911 Speedster",
+      "photos": [
+        {
+          "alt": "Silver Porsche 911 Speedster above the shoreline under an orange sunset",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02542-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02542-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view at a cypress overlooking the shore",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02523-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02523-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Side profile of the Speedster with a pastel sky over the ocean",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02552-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02552-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Wheel and front fender of the silver Speedster against the coastal bluffs",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02522-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02522-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view on the coast in the evening",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02563-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02563-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Speedster rear fairing and roll hoops against the sunset",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02574-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02574-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Black bucket seats and Speedster badge between them",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02531-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02531-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Center armrest and black stitched seats",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02534-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02534-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "View into the open cabin from above the silver rear quarter",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02465-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02465-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Silver Speedster in profile against the cliff",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02476-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02476-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear wheel and yellow brake caliper beside the rock face",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02472-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02472-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view across the road's double yellow lines",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02478-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02478-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Head-on view of the silver Speedster on a wooded uphill road",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02482-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02482-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Distant front view of the Speedster along a low rock wall",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02486-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02486-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Elevated three-quarter view beside a bend in the woods",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02493-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02493-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear view of the Speedster on the wooded road",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02513-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02513-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Silver Speedster under a cypress by the ocean at sunset",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02516-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02516-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Silver 911 Speedster in the distance on a wooded bend in late sunlight",
+          "gridWebp": {
+            "asset": "porsche-911-speedster/dsc02455-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-speedster/dsc02455-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "porsche-911-america",
+      "title": "Porsche 911 Carrera GTS Cabriolet America Edition",
+      "photos": [
+        {
+          "alt": "Blue Porsche 911 America Edition by the ocean with birds overhead",
+          "gridWebp": {
+            "asset": "porsche-911-america/startwiththispic-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/startwiththispic-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue side mirror with the ocean behind it",
+          "gridWebp": {
+            "asset": "porsche-911-america/911-2-of-5-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/911-2-of-5-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Porsche nose and crest beside coastal plants",
+          "gridWebp": {
+            "asset": "porsche-911-america/911-3-of-5-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/911-3-of-5-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Manual gear lever and center console",
+          "gridWebp": {
+            "asset": "porsche-911-america/911-4-of-5-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/911-4-of-5-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue 911 Cabriolet in profile along the ocean",
+          "gridWebp": {
+            "asset": "porsche-911-america/911-5-of-5-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/911-5-of-5-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "White multi-spoke wheel with a red pinstripe",
+          "gridWebp": {
+            "asset": "porsche-911-america/911-1-of-1-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/911-1-of-1-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Steering wheel and black cockpit in the blue 911 Cabriolet",
+          "gridWebp": {
+            "asset": "porsche-911-america/911-1-of-1-2-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/911-1-of-1-2-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Black seat, blue door sill, and red seat belt",
+          "gridWebp": {
+            "asset": "porsche-911-america/911-1-of-1-3-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/911-1-of-1-3-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Black door trim with red stitching",
+          "gridWebp": {
+            "asset": "porsche-911-america/911-1-of-1-4-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-america/911-1-of-1-4-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "maserati-mc20",
+      "title": "Maserati MC20",
+      "photos": [
+        {
+          "alt": "Red Maserati MC20 in motion on a two-lane road",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-01-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-01-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red MC20 on a hillside road above coastal fog",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-02-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-02-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red rear quarter with sunlit hills above the fog",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-03-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-03-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear glass and engine cover against the coastal hills",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-04-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-04-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Head-on view in front of a sunlit ridge",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-05-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-05-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view of the red Maserati above fog",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-06-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-06-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear glass and red bodywork in close-up",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-07-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-07-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Centered rear view with red taillights and hills beyond",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-08-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-08-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Maserati badge beside a black intake in the red bodywork",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-09-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-09-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Black front wheel and yellow caliper with a ridge behind",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-10-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-10-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Maserati in motion along a road under red light",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-11-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-11-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red MC20 at a turnout beneath the sunset sky",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-14-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-14-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red Maserati driving alongside a rock face",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-15-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-15-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front view of the Maserati driving through a curve above the fog",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-16-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Red Maserati in profile below a pastel sky over coastal fog",
+          "gridWebp": {
+            "asset": "maserati-mc20/mc20-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "maserati-mc20/mc20-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "porsche-718-spyder-rs",
+      "title": "Porsche 718 Spyder RS",
+      "photos": [
+        {
+          "alt": "Blue Porsche 718 Spyder RS at the marina against sunlit hills",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/startwiththisimage-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/startwiththisimage-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Porsche 718 Spyder RS at a marina in morning light",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-01-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-01-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear light detail on the blue bodywork",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-02-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-02-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view on the marina pavement",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-03-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-03-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Spyder RS in profile against the harbor and hills",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-05-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-05-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Open cockpit, black roll hoops, and yellow seat belt",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-06-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-06-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Porsche on a shaded road among tall trees",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-08-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-08-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Yellow Spyder RS script and side intake",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-09-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-09-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Silver wheel and yellow brake caliper",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-10-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-10-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Spyder RS embroidery on a black headrest",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-11-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-11-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Black hood vent and reflections in the blue front fender",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-12-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-12-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Porsche seen from above on a woodland road",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-13-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-13-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Front view of the blue Spyder under a canopy of trees",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-14-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-14-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view on a woodland road in warm sunlight",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-15-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-15-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "The embroidered Spyder RS headrest in golden light",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-16-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Head-on view of the blue Spyder framed by trees",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Low view of the blue nose and open cockpit under the trees",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-18-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-18-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Distant rear view on a road framed by branches",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-19-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-19-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Low rear three-quarter view in the woods",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-20-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-20-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Spyder RS in profile across a tree-lined road",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-21-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-21-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Black rear-deck vent and red pull tab",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-22-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-22-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Porsche on a bend overlooking hills at sunset",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Spyder RS beneath a streaked sky at sunset",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-24-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-24-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Blue Porsche below a pink and orange sunset",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-32-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-32-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Silhouette of the blue front quarter at dusk",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-35-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs/nick-s-rs-35-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "porsche-718-spyder-rs-ruby-star-neo",
+      "title": "Porsche 718 Spyder RS — Ruby Star Neo",
+      "photos": [
+        {
+          "alt": "Pink Porsche 718 Spyder RS beside flowers and a cypress",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-1-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-1-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Pink rear quarter and silver wheel in a coastal garden",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-2-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-2-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Side profile of the open pink Spyder RS",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-3-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-3-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Pink hood and front bumper beside bright flowers",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-4-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-4-of-17-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view of the pink Spyder beside a flower bed",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-5-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-5-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Head-on view of the Ruby Star Neo Porsche near a cypress",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-6-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-6-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Open cockpit and side mirror beneath the trees",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-7-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-7-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Pink rear deck and taillight beside the garden",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-8-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-8-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Pink Porsche framed by flowers and boulders",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-9-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-9-of-17-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front quarter and hood of the pink Spyder RS from above",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-10-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-10-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Open pink Spyder RS seen over a hedge",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-11-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-11-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Detail of the pink hood beside the windscreen",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-12-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-12-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Silver multi-spoke wheel and pink front fender",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-13-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-13-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Low angle along the side of the pink Spyder",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-14-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-14-of-17-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Cockpit and center console in the open-top Porsche",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-15-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-15-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Carbon-fiber dashboard trim in the Spyder RS",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-16-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-16-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Pink Porsche on a bend framed by trees and red foliage",
+          "gridWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-17-of-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-718-spyder-rs-ruby-star-neo/ruby-star-neo-spyder-17-of-17-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        }
+      ]
+    },
+    {
+      "slug": "porsche-911-turbo-s",
+      "title": "Porsche 911 Turbo S",
+      "photos": [
+        {
+          "alt": "Red Porsche 911 Turbo S on a coastal turnout",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-1-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-1-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear quarter and black wheel beside the ocean",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-2-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-2-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Raised red rear wing and taillight overlooking surf",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-3-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-3-of-23-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Headlight and curved red front fender",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-4-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-4-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red hood and front bumper beside the shore",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-5-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-5-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view of the Turbo S at a turnout",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-6-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-6-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view along the ocean at sunset",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-7-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-7-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red rear bumper and taillights with the ocean at dusk",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-8-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-8-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear deck grille against a pastel sky",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-9-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-9-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red side mirror and window along the coast",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-10-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-10-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Wheel and yellow brake caliper against the sunset",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-11-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-11-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Distant red Porsche on a coastal road at sunset",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-12-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-12-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear view of the Turbo S with the setting sun ahead",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-13-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-13-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view amongst the trees",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-14-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-14-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red Turbo S in warm light on a wooded road",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-15-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-15-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Close view of the red rear quarter beneath the trees",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-16-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-16-of-23-full.webp",
+            "width": 787,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red nose and black front wheel in late light",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-17-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-17-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Centered rear view on the wooded road",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-18-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-18-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Black wheel and yellow brake caliper with tree reflections",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-19-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-19-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Exhaust outlet and red rear bumper",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-20-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-20-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Lower bumper and grille from behind",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-21-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-21-of-23-full.webp",
+            "width": 788,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red Turbo S at the edge of a wooded road",
+          "gridWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-22-of-23-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "porsche-911-turbo-s/991-turbo-22-of-23-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        }
+      ]
+    },
+    {
+      "slug": "toyota-supra",
+      "title": "Toyota Supra",
+      "photos": [
+        {
+          "alt": "White Toyota Supra beneath the Bay Bridge at dusk",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-01-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-01-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view of the white Supra at the San Francisco waterfront",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-02-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-02-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "Rear wing of the Supra against the Bay Bridge at dusk",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-03-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-03-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "White rear quarter by a bridge tower and sunset sky",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-04-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-04-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front half of the white Supra against the San Francisco skyline",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-05-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-05-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Illuminated taillight and raised rear wing",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-06-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-06-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear view of the Supra beneath the lit Bay Bridge",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-07-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-07-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "White Supra with purple headlights facing the camera below the bridge",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-08-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-08-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front three-quarter view of the Supra with waterfront lights behind it",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-09-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-09-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        },
+        {
+          "alt": "White rear wing with city lights out of focus",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-10-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-10-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Red taillights underneath rows of lanterns in a narrow alley",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-13-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-13-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "White Supra from above under red and blue light",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-14-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-14-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Rear three-quarter view in a teal-lit alley",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-15-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-15-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Bright red taillight along a wall covered in graffiti",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-16-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-16-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "Front quarter of the white Supra under teal alley lighting",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-17-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-17-full.webp",
+            "width": 840,
+            "height": 1050
+          }
+        },
+        {
+          "alt": "White Supra framed by a graffiti-covered wall in a blue-lit alley",
+          "gridWebp": {
+            "asset": "toyota-supra/supra-edits-18-576.webp",
+            "width": 576,
+            "height": 768
+          },
+          "viewWebp": {
+            "asset": "toyota-supra/supra-edits-18-full.webp",
+            "width": 1050,
+            "height": 700
+          }
+        }
+      ]
+    }
+  ],
+  "design": [
+    {
+      "slug": "type-tales",
+      "title": "Type Tales",
+      "description": "I designed two posters for a typography exhibition.",
+      "discipline": "Exhibition Posters",
+      "photos": [
+        {
+          "alt": "Two Type Tales exhibition posters with contrasting type and color",
+          "coverOnly": true,
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/type-tales-pair-grid.webp",
+            "width": 850,
+            "height": 649
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/type-tales-pair.webp",
+            "width": 2048,
+            "height": 1563
+          }
+        },
+        {
+          "alt": "Type Tales poster with black serif lettering over a soft orange and blue gradient",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/type-tales-gradient-grid.webp",
+            "width": 679,
+            "height": 1050
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/type-tales-gradient.webp",
+            "width": 1011,
+            "height": 1563
+          }
+        },
+        {
+          "alt": "Type Tales poster with oversized yellow typography on hot pink",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/type-tales-pink-grid.webp",
+            "width": 680,
+            "height": 1050
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/type-tales-pink.webp",
+            "width": 1012,
+            "height": 1563
+          }
+        }
+      ]
+    },
+    {
+      "slug": "leap",
+      "title": "Leap",
+      "description": "The Leap wordmark uses a frog illustration as part of the lettering.",
+      "discipline": "Brand Identity Concept",
+      "photos": [
+        {
+          "alt": "Leap wordmark with a frog illustration, blue on cyan",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/leap-cyan-grid.webp",
+            "width": 850,
+            "height": 1037
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/leap-cyan.webp",
+            "width": 1679,
+            "height": 2048
+          }
+        },
+        {
+          "alt": "Leap wordmark with a frog illustration, black on white",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/leap-monochrome-grid.webp",
+            "width": 850,
+            "height": 1037
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/leap-monochrome.webp",
+            "width": 1679,
+            "height": 2048
+          }
+        },
+        {
+          "alt": "Leap wordmark with a frog illustration, orange on olive",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/leap-olive-grid.webp",
+            "width": 850,
+            "height": 1037
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/leap-olive.webp",
+            "width": 1679,
+            "height": 2048
+          }
+        },
+        {
+          "alt": "Leap wordmark with a frog illustration, neon green and red on black",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/leap-neon-grid.webp",
+            "width": 850,
+            "height": 1037
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/leap-neon.webp",
+            "width": 1679,
+            "height": 2048
+          }
+        }
+      ]
+    },
+    {
+      "slug": "run-with-envy",
+      "title": "Run With Envy",
+      "description": "I designed this shoebox with bold lettering and spray-paint textures.",
+      "discipline": "Shoebox Packaging",
+      "photos": [
+        {
+          "alt": "Unfolded Run With Envy shoebox dieline with indigo panels and orange lettering",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/run-with-envy-dieline-grid.webp",
+            "width": 700,
+            "height": 1050
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/run-with-envy-dieline.webp",
+            "width": 1365,
+            "height": 2048
+          }
+        }
+      ]
+    },
+    {
+      "slug": "experimental-typography",
+      "title": "Experimental Typography",
+      "description": "I used 3D lettering for Gone and cut shapes for Elimination.",
+      "photos": [
+        {
+          "alt": "Gone spelled in blue, three-dimensional letterforms along a diagonal",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/gone-lettering-grid.webp",
+            "width": 850,
+            "height": 850
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/gone-lettering.webp",
+            "width": 1800,
+            "height": 1800
+          }
+        },
+        {
+          "alt": "Elimination spelled in fragmented orange letterforms on hot pink",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/elimination-lettering-grid.webp",
+            "width": 850,
+            "height": 850
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/elimination-lettering.webp",
+            "width": 1800,
+            "height": 1800
+          }
+        }
+      ]
+    },
+    {
+      "slug": "emotional-intelligence",
+      "title": "A Man’s Strategy to Emotional Intelligence",
+      "description": "This poster presents advice on emotional intelligence over layered green shapes.",
+      "discipline": "Editorial Poster",
+      "photos": [
+        {
+          "alt": "Emotional intelligence poster with white type over green contour shapes",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/emotional-intelligence-poster-grid.webp",
+            "width": 679,
+            "height": 1050
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/emotional-intelligence-poster.webp",
+            "width": 1325,
+            "height": 2048
+          }
+        }
+      ]
+    },
+    {
+      "slug": "learning",
+      "title": "Learning",
+      "description": "These trading card mockups cover math, art, science, and history.",
+      "discipline": "Trading Card Game Concept",
+      "photos": [
+        {
+          "alt": "Four Learning trading card mockups for math, art, science, and history",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/learning-card-set-grid.webp",
+            "width": 850,
+            "height": 308
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/learning-card-set.webp",
+            "width": 2048,
+            "height": 743
+          }
+        },
+        {
+          "alt": "Equal Parts math card with a divided circle",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/learning-equal-parts-grid.webp",
+            "width": 502,
+            "height": 705
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/learning-equal-parts.webp",
+            "width": 502,
+            "height": 705
+          }
+        },
+        {
+          "alt": "Color Theory art card with a paint palette",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/learning-color-theory-grid.webp",
+            "width": 498,
+            "height": 705
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/learning-color-theory.webp",
+            "width": 498,
+            "height": 705
+          }
+        },
+        {
+          "alt": "Living Systems science card with a green leaf",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/learning-living-systems-grid.webp",
+            "width": 500,
+            "height": 705
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/learning-living-systems.webp",
+            "width": 500,
+            "height": 705
+          }
+        },
+        {
+          "alt": "Declaration history card with a golden quill",
+          "gridAvif": [],
+          "gridWebp": {
+            "asset": "design/learning-declaration-grid.webp",
+            "width": 507,
+            "height": 705
+          },
+          "viewAvif": [],
+          "viewWebp": {
+            "asset": "design/learning-declaration.webp",
+            "width": 507,
+            "height": 705
+          }
+        }
+      ]
+    }
+  ]
+}
