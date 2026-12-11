@@ -39,7 +39,7 @@ function setupHomeLines(canvas, motionPreference, signal) {
   if (!ink) return;
 
   const background = 'html, body, #preview-content, .home-intro, .masthead, .home-showcase, .site-footer';
-  let prefersStill = motionPreference.matches;
+  let prefersStill = motionPreference?.matches ?? false;
   let width;
   let height;
   let radiusSquared;
@@ -200,7 +200,7 @@ function setupHomeLines(canvas, motionPreference, signal) {
       schedule();
     }
   }, { signal });
-  motionPreference.addEventListener('change', () => {
+  motionPreference?.addEventListener('change', () => {
     prefersStill = motionPreference.matches;
     stop();
     paint(performance.now());
@@ -216,7 +216,7 @@ function setupHomeName(heading, motionPreference, signal) {
   const letters = Array.from(heading.querySelectorAll('.name-letter'));
   if (typeof letters[0]?.animate !== 'function') return;
 
-  let prefersStill = motionPreference.matches;
+  let prefersStill = motionPreference?.matches ?? false;
   const motions = [
     { enter:'perspective(6em) translateY(.55em) rotateX(-92deg)', leave:'perspective(6em) translateY(-.42em) rotateX(90deg)' },
     { enter:'perspective(5em) translateY(-.48em) rotateX(94deg)', leave:'perspective(5em) translateY(.4em) rotateX(-90deg)' },
@@ -255,7 +255,7 @@ function setupHomeName(heading, motionPreference, signal) {
     }
   }
 
-  motionPreference.addEventListener('change', () => {
+  motionPreference?.addEventListener('change', () => {
     prefersStill = motionPreference.matches;
     stop();
     if (!prefersStill) letters.forEach(playIntro);
@@ -263,14 +263,26 @@ function setupHomeName(heading, motionPreference, signal) {
   return stop;
 }
 
+function hasHomeMotionOverride() {
+  const selection = new URLSearchParams(location.search).get('motion');
+  const storageKey = 'lorenzo-cilia-portfolio:home-motion';
+  try {
+    if (selection === 'on') localStorage.setItem(storageKey, 'on');
+    if (selection === 'system') localStorage.removeItem(storageKey);
+    return localStorage.getItem(storageKey) === 'on';
+  } catch {
+    return selection === 'on';
+  }
+}
+
 function setupHomeMotion(scope) {
   const canvas = scope.querySelector('.home-lines');
   if (!canvas) return;
 
   const cleanup = new AbortController();
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const stopLines = setupHomeLines(canvas, reducedMotion, cleanup.signal);
-  const stopName = setupHomeName(scope.querySelector('.masthead h1'), reducedMotion, cleanup.signal);
+  const motionPreference = hasHomeMotionOverride() ? null : matchMedia('(prefers-reduced-motion: reduce)');
+  const stopLines = setupHomeLines(canvas, motionPreference, cleanup.signal);
+  const stopName = setupHomeName(scope.querySelector('.masthead h1'), motionPreference, cleanup.signal);
   return () => {
     cleanup.abort();
     stopLines?.();

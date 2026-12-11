@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile, unlink } from 'node:fs/promises';
 import { basename, dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -266,12 +267,13 @@ function gallery(project, context) {
 }
 
 function documentPage(context, metadata, body) {
+  const scriptVersion = metadata.scriptVersion ? '?v=' + metadata.scriptVersion : '';
   return `${head(context, metadata)}
 <body>
   ${navigation(context, metadata)}
   ${body}
   ${footer(context, metadata.homepage)}
-  <script src="${context.resource('site.js')}" defer></script>
+  <script src="${context.resource('site.js')}${scriptVersion}" defer></script>
 </body>
 </html>
 `;
@@ -325,7 +327,9 @@ const sectionTitle = section => section.title + ' | ' + name;
 
 async function writeProject() {
   const homepage = staticContext('');
-  await writeFile(join(root, 'index.html'), documentPage(homepage, homeMetadata, home(homepage)));
+  const script = await readFile(join(root, 'site.js'));
+  const scriptVersion = createHash('sha256').update(script).digest('hex').slice(0, 12);
+  await writeFile(join(root, 'index.html'), documentPage(homepage, { ...homeMetadata, scriptVersion }, home(homepage)));
   const indexContext = staticContext('../');
   for (const section of sections) {
     const folder = join(root, section.slug);
