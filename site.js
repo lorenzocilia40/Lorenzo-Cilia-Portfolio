@@ -56,15 +56,15 @@ function setupHomeLines(canvas, motionPreference, signal) {
   function paint(time = 0) {
     ink.clearRect(0, 0, width, height);
     ink.beginPath();
-    const phase = time * .00028;
+    const phase = time * .0008;
     for (const line of lines) {
       for (let row = 0; row < rows.length; row++) {
         const y = rows[row];
         let x = line[row];
         const u = x / width;
         const v = y / height;
-        x += Math.sin(u * 4.4 - v * 5.2 + phase) * 4.5 +
-          Math.sin(u * 2.7 + v * 3.1 - phase * .7) * 2.5;
+        x += Math.sin(u * 4.4 - v * 5.2 + phase) * 9 +
+          Math.sin(u * 2.7 + v * 3.1 - phase * .7) * 5;
         if (strength) {
           // Pull the lines together near the pointer and shear them along the fold.
           const dx = centerX - x;
