@@ -180,6 +180,7 @@ function home(context) {
     <div class="masthead">
       <h1 aria-label="${escape(name)}">${displayName}</h1>
       ${introduction ? `<p class="home-statement">${escape(introduction)}</p>` : ''}
+      <button class="motion-toggle" type="button" aria-pressed="false" hidden>Enable motion</button>
     </div>
     <div class="home-showcase${leadArtwork ? '' : ' home-showcase--single'}">
       <a class="home-feature home-feature--photo" href="${context.page('photography')}" aria-labelledby="home-photography-label"${context.preview ? '' : ' id="photography"'}>
