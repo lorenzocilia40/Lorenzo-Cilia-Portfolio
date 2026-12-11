@@ -53,13 +53,18 @@ function setupHomeLines(canvas, reducedMotion, signal) {
   let frame;
   let previousTime = 0;
 
-  function paint() {
+  function paint(time = 0) {
     ink.clearRect(0, 0, width, height);
     ink.beginPath();
+    const phase = time * .00028;
     for (const line of lines) {
       for (let row = 0; row < rows.length; row++) {
         const y = rows[row];
         let x = line[row];
+        const u = x / width;
+        const v = y / height;
+        x += Math.sin(u * 4.4 - v * 5.2 + phase) * 4.5 +
+          Math.sin(u * 2.7 + v * 3.1 - phase * .7) * 2.5;
         if (strength) {
           // Pull the lines together near the pointer and shear them along the fold.
           const dx = centerX - x;
@@ -105,7 +110,7 @@ function setupHomeLines(canvas, reducedMotion, signal) {
         return x + spread * (.64 * fold + .36 * lean);
       });
     });
-    paint();
+    paint(performance.now());
   }
 
   function schedule() {
@@ -128,19 +133,16 @@ function setupHomeLines(canvas, reducedMotion, signal) {
     strength += (desiredStrength - strength) * ease;
     if (Math.abs(desiredStrength - strength) < .003) strength = desiredStrength;
 
-    let moving = false;
     if (target) {
       centerX += (target.x - centerX) * ease;
       centerY += (target.y - centerY) * ease;
-      moving = Math.hypot(target.x - centerX, target.y - centerY) > .5;
-      if (!moving) {
+      if (Math.hypot(target.x - centerX, target.y - centerY) <= .5) {
         centerX = target.x;
         centerY = target.y;
       }
     }
-    paint();
-    if (moving || strength !== desiredStrength || touchUntil) schedule();
-    else previousTime = 0;
+    paint(time);
+    schedule();
   }
 
   function follow(event, duration = 0) {
@@ -193,15 +195,20 @@ function setupHomeLines(canvas, reducedMotion, signal) {
   window.addEventListener('resize', resize, { signal });
   document.addEventListener('visibilitychange', () => {
     stop();
-    if (!document.hidden) paint();
+    if (!document.hidden) {
+      paint(performance.now());
+      schedule();
+    }
   }, { signal });
   reducedMotion.addEventListener('change', event => {
     prefersStill = event.matches;
     stop();
-    paint();
+    paint(performance.now());
+    if (!prefersStill) schedule();
   }, { signal });
 
   resize();
+  schedule();
   return stop;
 }
 
@@ -211,10 +218,10 @@ function setupHomeName(heading, reducedMotion, signal) {
 
   let prefersStill = reducedMotion.matches;
   const motions = [
-    { enter:'perspective(6em) translateY(.39em) rotateX(-77deg)', leave:'perspective(6em) translateY(-.29em) rotateX(76deg)' },
-    { enter:'translateY(-.44em) scaleY(.7)', leave:'translateY(.36em) scaleY(.7)' },
-    { enter:'perspective(5em) translateX(-.13em) rotateY(78deg)', leave:'perspective(5em) translateX(.13em) rotateY(-78deg)' },
-    { enter:'translate(.17em, .32em) rotate(10deg)', leave:'translate(-.14em, -.26em) rotate(-8deg)' },
+    { enter:'perspective(6em) translateY(.55em) rotateX(-92deg)', leave:'perspective(6em) translateY(-.42em) rotateX(90deg)' },
+    { enter:'perspective(5em) translateY(-.48em) rotateX(94deg)', leave:'perspective(5em) translateY(.4em) rotateX(-90deg)' },
+    { enter:'perspective(5em) translateX(-.18em) rotateY(90deg)', leave:'perspective(5em) translateX(.18em) rotateY(-90deg)' },
+    { enter:'translate(.19em, .34em) rotate(14deg)', leave:'translate(-.15em, -.27em) rotate(-12deg)' },
   ];
   const settled = { transform:'none', opacity:1 };
   const easeOut = 'cubic-bezier(.17,.76,.25,1)';
@@ -225,7 +232,7 @@ function setupHomeName(heading, reducedMotion, signal) {
       letter.animate([
         { transform:enter, opacity:.08 },
         settled,
-      ], { duration:565, delay:index * 32, easing:easeOut, fill:'backwards' });
+      ], { duration:800, delay:index * 44, easing:easeOut, fill:'backwards' });
     }
 
     letter.parentElement.addEventListener('pointerenter', event => {
@@ -235,7 +242,7 @@ function setupHomeName(heading, reducedMotion, signal) {
         { transform:leave, opacity:0, offset:.38 },
         { transform:enter, opacity:0, offset:.4, easing:easeOut },
         settled,
-      ], { duration:450 });
+      ], { duration:560 });
     }, { signal });
   });
 
