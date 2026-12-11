@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -34,7 +35,33 @@ jobs:
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v5
         with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: .
+      - name: Wait for site artifact to become available
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPOSITORY: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          delay=1
+          for attempt in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            if gh api "repos/${GH_REPOSITORY}/actions/runs/${RUN_ID}/artifacts" \
+              --jq 'any(.artifacts[]; .name == env.ARTIFACT_NAME and (.expired | not))' \
+              | grep -q '^true$'; then
+              echo "Pages artifact is available."
+              exit 0
+            fi
+            if [ "$attempt" -lt 12 ]; then
+              echo "Pages artifact is not listed yet; retrying in ${delay}s."
+              sleep "$delay"
+              delay=$((delay < 20 ? delay * 2 : 20))
+            fi
+          done
+          echo "::error::Pages artifact '${ARTIFACT_NAME}' did not become available."
+          exit 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
