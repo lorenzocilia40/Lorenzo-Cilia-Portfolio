@@ -34,12 +34,12 @@ function setupGlass(nav) {
   });
 }
 
-function setupHomeLines(canvas, reducedMotion, signal) {
+function setupHomeLines(canvas, motionPreference, signal) {
   const ink = canvas.getContext('2d');
   if (!ink) return;
 
   const background = 'html, body, #preview-content, .home-intro, .masthead, .home-showcase, .site-footer';
-  let prefersStill = reducedMotion.matches;
+  let prefersStill = motionPreference.matches;
   let width;
   let height;
   let radiusSquared;
@@ -200,8 +200,8 @@ function setupHomeLines(canvas, reducedMotion, signal) {
       schedule();
     }
   }, { signal });
-  reducedMotion.addEventListener('change', event => {
-    prefersStill = event.matches;
+  motionPreference.addEventListener('change', () => {
+    prefersStill = motionPreference.matches;
     stop();
     paint(performance.now());
     if (!prefersStill) schedule();
@@ -212,11 +212,11 @@ function setupHomeLines(canvas, reducedMotion, signal) {
   return stop;
 }
 
-function setupHomeName(heading, reducedMotion, signal) {
+function setupHomeName(heading, motionPreference, signal) {
   const letters = Array.from(heading.querySelectorAll('.name-letter'));
   if (typeof letters[0]?.animate !== 'function') return;
 
-  let prefersStill = reducedMotion.matches;
+  let prefersStill = motionPreference.matches;
   const motions = [
     { enter:'perspective(6em) translateY(.55em) rotateX(-92deg)', leave:'perspective(6em) translateY(-.42em) rotateX(90deg)' },
     { enter:'perspective(5em) translateY(-.48em) rotateX(94deg)', leave:'perspective(5em) translateY(.4em) rotateX(-90deg)' },
@@ -226,14 +226,17 @@ function setupHomeName(heading, reducedMotion, signal) {
   const settled = { transform:'none', opacity:1 };
   const easeOut = 'cubic-bezier(.17,.76,.25,1)';
 
+  function playIntro(letter, index) {
+    const { enter } = motions[index % motions.length];
+    letter.animate([
+      { transform:enter, opacity:.08 },
+      settled,
+    ], { duration:800, delay:index * 44, easing:easeOut, fill:'backwards' });
+  }
+
   letters.forEach((letter, index) => {
     const { enter, leave } = motions[index % motions.length];
-    if (!prefersStill) {
-      letter.animate([
-        { transform:enter, opacity:.08 },
-        settled,
-      ], { duration:800, delay:index * 44, easing:easeOut, fill:'backwards' });
-    }
+    if (!prefersStill) playIntro(letter, index);
 
     letter.parentElement.addEventListener('pointerenter', event => {
       if (event.pointerType === 'touch' || prefersStill || letter.getAnimations().length) return;
@@ -252,9 +255,10 @@ function setupHomeName(heading, reducedMotion, signal) {
     }
   }
 
-  reducedMotion.addEventListener('change', event => {
-    prefersStill = event.matches;
+  motionPreference.addEventListener('change', () => {
+    prefersStill = motionPreference.matches;
     stop();
+    if (!prefersStill) letters.forEach(playIntro);
   }, { signal });
   return stop;
 }
@@ -263,10 +267,34 @@ function setupHomeMotion(scope) {
   const canvas = scope.querySelector('.home-lines');
   if (!canvas) return;
 
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const cleanup = new AbortController();
-  const stopLines = setupHomeLines(canvas, reducedMotion, cleanup.signal);
-  const stopName = setupHomeName(scope.querySelector('.masthead h1'), reducedMotion, cleanup.signal);
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const motionEvents = new EventTarget();
+  const toggle = scope.querySelector('.motion-toggle');
+  let motionOverride = false;
+  const motionPreference = {
+    get matches() { return reducedMotion.matches && !motionOverride; },
+    addEventListener: motionEvents.addEventListener.bind(motionEvents),
+  };
+
+  function updateMotionPreference() {
+    if (toggle) {
+      toggle.hidden = !reducedMotion.matches;
+      toggle.textContent = motionOverride ? 'Turn motion off' : 'Enable motion';
+      toggle.setAttribute('aria-pressed', String(motionOverride));
+    }
+    motionEvents.dispatchEvent(new Event('change'));
+  }
+
+  reducedMotion.addEventListener('change', updateMotionPreference, { signal:cleanup.signal });
+  toggle?.addEventListener('click', () => {
+    motionOverride = !motionOverride;
+    updateMotionPreference();
+  }, { signal:cleanup.signal });
+  updateMotionPreference();
+
+  const stopLines = setupHomeLines(canvas, motionPreference, cleanup.signal);
+  const stopName = setupHomeName(scope.querySelector('.masthead h1'), motionPreference, cleanup.signal);
   return () => {
     cleanup.abort();
     stopLines?.();

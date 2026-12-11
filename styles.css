@@ -180,6 +180,21 @@ img, picture { display: block; }
   line-height: 1.55;
   text-wrap: balance;
 }
+.motion-toggle {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  margin-block-start: 12px;
+  padding-inline: 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-mute);
+  font: 600 .82rem var(--sans);
+  cursor: pointer;
+}
+.motion-toggle:hover { border-color: var(--deep-red); color: var(--deep-red); }
+.motion-toggle[hidden] { display: none; }
 .home-showcase {
   display: grid;
   grid-template-columns: minmax(0, 2.55fr) minmax(0, 1fr);
