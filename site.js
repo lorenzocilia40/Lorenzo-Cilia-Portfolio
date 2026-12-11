@@ -269,32 +269,8 @@ function setupHomeMotion(scope) {
 
   const cleanup = new AbortController();
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const motionEvents = new EventTarget();
-  const toggle = scope.querySelector('.motion-toggle');
-  let motionOverride = false;
-  const motionPreference = {
-    get matches() { return reducedMotion.matches && !motionOverride; },
-    addEventListener: motionEvents.addEventListener.bind(motionEvents),
-  };
-
-  function updateMotionPreference() {
-    if (toggle) {
-      toggle.hidden = !reducedMotion.matches;
-      toggle.textContent = motionOverride ? 'Turn motion off' : 'Enable motion';
-      toggle.setAttribute('aria-pressed', String(motionOverride));
-    }
-    motionEvents.dispatchEvent(new Event('change'));
-  }
-
-  reducedMotion.addEventListener('change', updateMotionPreference, { signal:cleanup.signal });
-  toggle?.addEventListener('click', () => {
-    motionOverride = !motionOverride;
-    updateMotionPreference();
-  }, { signal:cleanup.signal });
-  updateMotionPreference();
-
-  const stopLines = setupHomeLines(canvas, motionPreference, cleanup.signal);
-  const stopName = setupHomeName(scope.querySelector('.masthead h1'), motionPreference, cleanup.signal);
+  const stopLines = setupHomeLines(canvas, reducedMotion, cleanup.signal);
+  const stopName = setupHomeName(scope.querySelector('.masthead h1'), reducedMotion, cleanup.signal);
   return () => {
     cleanup.abort();
     stopLines?.();
