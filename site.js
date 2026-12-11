@@ -161,6 +161,10 @@ function setupHomeLines(canvas, reducedMotion, signal) {
     if (strength) schedule();
   }
 
+  function isBackground(target) {
+    return target.closest?.(background);
+  }
+
   function stop() {
     if (frame !== undefined) cancelAnimationFrame(frame);
     frame = undefined;
@@ -172,11 +176,11 @@ function setupHomeLines(canvas, reducedMotion, signal) {
 
   document.addEventListener('pointermove', event => {
     if (event.pointerType === 'touch') return;
-    if (event.target.matches?.(background)) follow(event);
+    if (isBackground(event.target)) follow(event);
     else release();
   }, { passive:true, signal });
   document.addEventListener('pointerdown', event => {
-    if (event.pointerType === 'touch' && event.isPrimary && event.target.matches?.(background)) {
+    if (event.pointerType === 'touch' && event.isPrimary && isBackground(event.target)) {
       follow(event, 240);
     }
   }, { passive:true, signal });
