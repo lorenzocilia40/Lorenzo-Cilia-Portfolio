@@ -34,12 +34,11 @@ function setupGlass(nav) {
   });
 }
 
-function setupHomeLines(canvas, motionPreference, signal) {
+function setupHomeLines(canvas, signal) {
   const ink = canvas.getContext('2d');
   if (!ink) return;
 
   const background = 'html, body, #preview-content, .home-intro, .masthead, .home-showcase, .site-footer';
-  let prefersStill = motionPreference?.matches ?? false;
   let width;
   let height;
   let radiusSquared;
@@ -114,7 +113,7 @@ function setupHomeLines(canvas, motionPreference, signal) {
   }
 
   function schedule() {
-    if (frame === undefined && !prefersStill && !document.hidden) {
+    if (frame === undefined && !document.hidden) {
       frame = requestAnimationFrame(update);
     }
   }
@@ -146,7 +145,6 @@ function setupHomeLines(canvas, motionPreference, signal) {
   }
 
   function follow(event, duration = 0) {
-    if (prefersStill) return;
     const { clientX:x, clientY:y } = event;
     if (!strength && !target) {
       centerX = x;
@@ -200,23 +198,15 @@ function setupHomeLines(canvas, motionPreference, signal) {
       schedule();
     }
   }, { signal });
-  motionPreference?.addEventListener('change', () => {
-    prefersStill = motionPreference.matches;
-    stop();
-    paint(performance.now());
-    if (!prefersStill) schedule();
-  }, { signal });
-
   resize();
   schedule();
   return stop;
 }
 
-function setupHomeName(heading, motionPreference, signal) {
+function setupHomeName(heading, signal) {
   const letters = Array.from(heading.querySelectorAll('.name-letter'));
   if (typeof letters[0]?.animate !== 'function') return;
 
-  let prefersStill = motionPreference?.matches ?? false;
   const motions = [
     { enter:'perspective(6em) translateY(.55em) rotateX(-92deg)', leave:'perspective(6em) translateY(-.42em) rotateX(90deg)' },
     { enter:'perspective(5em) translateY(-.48em) rotateX(94deg)', leave:'perspective(5em) translateY(.4em) rotateX(-90deg)' },
@@ -226,20 +216,15 @@ function setupHomeName(heading, motionPreference, signal) {
   const settled = { transform:'none', opacity:1 };
   const easeOut = 'cubic-bezier(.17,.76,.25,1)';
 
-  function playIntro(letter, index) {
-    const { enter } = motions[index % motions.length];
+  letters.forEach((letter, index) => {
+    const { enter, leave } = motions[index % motions.length];
     letter.animate([
       { transform:enter, opacity:.08 },
       settled,
     ], { duration:800, delay:index * 44, easing:easeOut, fill:'backwards' });
-  }
-
-  letters.forEach((letter, index) => {
-    const { enter, leave } = motions[index % motions.length];
-    if (!prefersStill) playIntro(letter, index);
 
     letter.parentElement.addEventListener('pointerenter', event => {
-      if (event.pointerType === 'touch' || prefersStill || letter.getAnimations().length) return;
+      if (event.pointerType === 'touch' || letter.getAnimations().length) return;
       letter.animate([
         { ...settled, easing:'cubic-bezier(.34,0,.75,.5)' },
         { transform:leave, opacity:0, offset:.38 },
@@ -255,24 +240,7 @@ function setupHomeName(heading, motionPreference, signal) {
     }
   }
 
-  motionPreference?.addEventListener('change', () => {
-    prefersStill = motionPreference.matches;
-    stop();
-    if (!prefersStill) letters.forEach(playIntro);
-  }, { signal });
   return stop;
-}
-
-function hasHomeMotionOverride() {
-  const selection = new URLSearchParams(location.search).get('motion');
-  const storageKey = 'lorenzo-cilia-portfolio:home-motion';
-  try {
-    if (selection === 'on') localStorage.setItem(storageKey, 'on');
-    if (selection === 'system') localStorage.removeItem(storageKey);
-    return localStorage.getItem(storageKey) === 'on';
-  } catch {
-    return selection === 'on';
-  }
 }
 
 function setupHomeMotion(scope) {
@@ -280,9 +248,8 @@ function setupHomeMotion(scope) {
   if (!canvas) return;
 
   const cleanup = new AbortController();
-  const motionPreference = hasHomeMotionOverride() ? null : matchMedia('(prefers-reduced-motion: reduce)');
-  const stopLines = setupHomeLines(canvas, motionPreference, cleanup.signal);
-  const stopName = setupHomeName(scope.querySelector('.masthead h1'), motionPreference, cleanup.signal);
+  const stopLines = setupHomeLines(canvas, cleanup.signal);
+  const stopName = setupHomeName(scope.querySelector('.masthead h1'), cleanup.signal);
   return () => {
     cleanup.abort();
     stopLines?.();
